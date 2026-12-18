@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "S": {
+      "item": "minecraft:lever"
+    },
+    "C": {
+      "item": "minecraft:lapis_lazuli"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    }
+  },
+  "pattern": [
+    " I ",
+    "SCG",
+    " I "
+  ],
+  "result": {
+    "count": 1,
+    "item": "realisticnightvision:ir_laser"
+  }
+}

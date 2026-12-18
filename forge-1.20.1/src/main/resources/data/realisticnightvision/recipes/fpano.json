@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "B": {
+      "item": "minecraft:iron_block"
+    },
+    "G": {
+      "item": "realisticnightvision:gpnvg_18"
+    },
+    "S": {
+      "item": "realisticnightvision:thermal_sensor_640"
+    }
+  },
+  "pattern": [
+    " D ",
+    "BGS",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "item": "realisticnightvision:fpano"
+  }
+}

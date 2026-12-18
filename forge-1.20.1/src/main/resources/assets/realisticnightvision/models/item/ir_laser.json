@@ -1,0 +1,32 @@
+{
+  "gui_light": "side",
+  "texture_size": [16, 16],
+  "textures": {
+    "particle": "realisticnightvision:item/ir_laser",
+    "body": "realisticnightvision:item/ir_laser",
+    "indicator": "realisticnightvision:item/ir_laser_indicator"
+  },
+  "elements": [
+    {"name": "housing", "from": [5.5, 6, 3], "to": [10.5, 10, 13], "faces": {"north": {"uv": [0, 0, 8, 8], "texture": "#body"}, "east": {"uv": [0, 0, 8, 8], "texture": "#body"}, "south": {"uv": [0, 0, 8, 8], "texture": "#body"}, "west": {"uv": [0, 0, 8, 8], "texture": "#body"}, "up": {"uv": [0, 0, 8, 8], "texture": "#body"}, "down": {"uv": [0, 0, 8, 8], "texture": "#body"}}},
+    {"name": "front", "from": [5.25, 5.75, 2.25], "to": [10.75, 10.25, 3], "faces": {"north": {"uv": [8, 0, 16, 8], "texture": "#body"}, "east": {"uv": [8, 0, 16, 8], "texture": "#body"}, "south": {"uv": [8, 0, 16, 8], "texture": "#body"}, "west": {"uv": [8, 0, 16, 8], "texture": "#body"}, "up": {"uv": [8, 0, 16, 8], "texture": "#body"}, "down": {"uv": [8, 0, 16, 8], "texture": "#body"}}},
+    {"name": "laser_lens", "from": [6, 7.25, 2.1], "to": [7.5, 8.75, 2.25], "faces": {"north": {"uv": [8, 8, 12, 12], "texture": "#body"}, "east": {"uv": [8, 8, 12, 12], "texture": "#body"}, "south": {"uv": [8, 8, 12, 12], "texture": "#body"}, "west": {"uv": [8, 8, 12, 12], "texture": "#body"}, "up": {"uv": [8, 8, 12, 12], "texture": "#body"}, "down": {"uv": [8, 8, 12, 12], "texture": "#body"}}},
+    {"name": "window", "from": [8.25, 7, 2.1], "to": [10, 9, 2.25], "faces": {"north": {"uv": [12, 8, 16, 12], "texture": "#body"}, "east": {"uv": [12, 8, 16, 12], "texture": "#body"}, "south": {"uv": [12, 8, 16, 12], "texture": "#body"}, "west": {"uv": [12, 8, 16, 12], "texture": "#body"}, "up": {"uv": [12, 8, 16, 12], "texture": "#body"}, "down": {"uv": [12, 8, 16, 12], "texture": "#body"}}},
+    {"name": "rear_cap", "from": [6, 6.5, 13], "to": [10, 9.5, 14], "faces": {"north": {"uv": [8, 0, 16, 8], "texture": "#body"}, "east": {"uv": [8, 0, 16, 8], "texture": "#body"}, "south": {"uv": [8, 0, 16, 8], "texture": "#body"}, "west": {"uv": [8, 0, 16, 8], "texture": "#body"}, "up": {"uv": [8, 0, 16, 8], "texture": "#body"}, "down": {"uv": [8, 0, 16, 8], "texture": "#body"}}},
+    {"name": "button", "from": [7, 10, 6], "to": [9, 10.4, 9], "faces": {"north": {"uv": [0, 8, 4, 12], "texture": "#body"}, "east": {"uv": [0, 8, 4, 12], "texture": "#body"}, "south": {"uv": [0, 8, 4, 12], "texture": "#body"}, "west": {"uv": [0, 8, 4, 12], "texture": "#body"}, "up": {"uv": [0, 8, 4, 12], "texture": "#body"}, "down": {"uv": [0, 8, 4, 12], "texture": "#body"}}},
+    {"name": "indicator", "from": [7.5, 10, 11], "to": [8.5, 10.3, 12], "faces": {"north": {"uv": [0, 0, 16, 16], "texture": "#indicator"}, "east": {"uv": [0, 0, 16, 16], "texture": "#indicator"}, "south": {"uv": [0, 0, 16, 16], "texture": "#indicator"}, "west": {"uv": [0, 0, 16, 16], "texture": "#indicator"}, "up": {"uv": [0, 0, 16, 16], "texture": "#indicator"}, "down": {"uv": [0, 0, 16, 16], "texture": "#indicator"}}},
+    {"name": "rail", "from": [6.75, 5.5, 4.5], "to": [9.25, 6, 11.5], "faces": {"north": {"uv": [4, 8, 8, 12], "texture": "#body"}, "east": {"uv": [4, 8, 8, 12], "texture": "#body"}, "south": {"uv": [4, 8, 8, 12], "texture": "#body"}, "west": {"uv": [4, 8, 8, 12], "texture": "#body"}, "up": {"uv": [4, 8, 8, 12], "texture": "#body"}, "down": {"uv": [4, 8, 8, 12], "texture": "#body"}}}
+  ],
+  "display": {
+    "thirdperson_righthand": {"rotation": [0, 0, 0], "translation": [0, 1, -2], "scale": [0.55, 0.55, 0.55]},
+    "thirdperson_lefthand": {"rotation": [0, 0, 0], "translation": [0, 1, -2], "scale": [0.55, 0.55, 0.55]},
+    "firstperson_righthand": {"rotation": [0, 0, 0], "translation": [0, 2, -1], "scale": [0.7, 0.7, 0.7]},
+    "firstperson_lefthand": {"rotation": [0, 0, 0], "translation": [0, 2, -1], "scale": [0.7, 0.7, 0.7]},
+    "ground": {"translation": [0, 2, 0], "scale": [0.5, 0.5, 0.5]},
+    "gui": {"rotation": [25, 120, 0], "translation": [0, 0, 0], "scale": [0.9, 0.9, 0.9]},
+    "head": {"translation": [0, 13, 7]},
+    "fixed": {"rotation": [0, 90, 0], "scale": [0.9, 0.9, 0.9]}
+  },
+  "overrides": [
+    {"predicate": {"realisticnightvision:lit": 1}, "model": "realisticnightvision:item/ir_laser_on"}
+  ]
+}

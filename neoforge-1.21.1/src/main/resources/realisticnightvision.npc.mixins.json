@@ -1,0 +1,22 @@
+{
+    "required": true,
+    "package": "com.victoryfirestudios.realisticnightvision.npc.mixin",
+    "compatibilityLevel": "JAVA_21",
+    "mixins": [
+        "ContainerNPCInvMixin",
+        "DataAIMixin",
+        "NPCAttackSelectorMixin",
+        "NpcTargetGoalMixin"
+    ],
+    "client": [
+        "GuiNpcAIMixin",
+        "GuiNPCInvMixin",
+        "PointBlankGunRendererMixin",
+        "RenderCustomNpcPoseMixin"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    },
+    "minVersion": "0.8",
+    "plugin": "com.victoryfirestudios.realisticnightvision.npc.NpcMixinPlugin"
+}

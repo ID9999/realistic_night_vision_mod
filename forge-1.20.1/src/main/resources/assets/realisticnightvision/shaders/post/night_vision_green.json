@@ -1,0 +1,224 @@
+{
+    "targets": [
+        "lit",
+        "focused",
+        "darkness",
+        "scene",
+        "swap",
+        "brightness",
+        "brightnessCopy",
+        {
+            "name": "abc",
+            "width": 4,
+            "height": 1
+        },
+        {
+            "name": "abcCopy",
+            "width": 4,
+            "height": 1
+        }
+    ],
+    "passes": [
+        {
+            "name": "realisticnightvision:flashlight",
+            "intarget": "minecraft:main",
+            "outtarget": "lit",
+            "auxtargets": [
+                {
+                    "name": "MainDepthSampler",
+                    "id": "minecraft:main:depth"
+                },
+                {
+                    "name": "SceneSampler",
+                    "id": "minecraft:main"
+                }
+            ],
+            "uniforms": []
+        },
+        {
+            "name": "realisticnightvision:night_vision_copy",
+            "intarget": "lit",
+            "outtarget": "scene",
+            "uniforms": []
+        },
+        {
+            "name": "realisticnightvision:night_vision_focus",
+            "intarget": "lit",
+            "outtarget": "focused",
+            "auxtargets": [
+                {
+                    "name": "MainDepthSampler",
+                    "id": "minecraft:main:depth"
+                }
+            ],
+            "uniforms": []
+        },
+        {
+            "name": "realisticnightvision:blit",
+            "intarget": "brightness",
+            "outtarget": "brightnessCopy",
+            "uniforms": []
+        },
+        {
+            "name": "realisticnightvision:night_vision_brightness",
+            "intarget": "focused",
+            "outtarget": "brightness",
+            "auxtargets": [
+                {
+                    "name": "BrightnessCopySampler",
+                    "id": "brightnessCopy"
+                }
+            ],
+            "uniforms": [
+                {
+                    "name": "speed",
+                    "values": [
+                        1.5
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "realisticnightvision:abc_copy",
+            "intarget": "abc",
+            "outtarget": "abcCopy",
+            "uniforms": []
+        },
+        {
+            "name": "realisticnightvision:night_vision_abc",
+            "intarget": "focused",
+            "outtarget": "abc",
+            "auxtargets": [
+                {
+                    "name": "BrightnessSampler",
+                    "id": "brightness"
+                },
+                {
+                    "name": "AbcCopySampler",
+                    "id": "abcCopy"
+                }
+            ],
+            "uniforms": []
+        },
+        {
+            "name": "realisticnightvision:night_vision",
+            "intarget": "focused",
+            "outtarget": "swap",
+            "auxtargets": [
+                {
+                    "name": "BrightnessSampler",
+                    "id": "brightness"
+                },
+                {
+                    "name": "AbcSampler",
+                    "id": "abc"
+                }
+            ],
+            "uniforms": [
+                {
+                    "name": "colorSensitivity",
+                    "values": [
+                        0.15,
+                        1.0,
+                        0.4
+                    ]
+                },
+                {
+                    "name": "noiseStrength",
+                    "values": [
+                        0.075
+                    ]
+                },
+                {
+                    "name": "amplification",
+                    "values": [
+                        39.0
+                    ]
+                },
+                {
+                    "name": "phosphorColor",
+                    "values": [
+                        0.639215,
+                        1.0,
+                        0.0
+                    ]
+                },
+                {
+                    "name": "anomalyChance",
+                    "values": [
+                        5e-05
+                    ]
+                },
+                {
+                    "name": "anomalyStrength",
+                    "values": [
+                        0.55
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "realisticnightvision:night_vision_darkness",
+            "intarget": "minecraft:main",
+            "outtarget": "darkness",
+            "auxtargets": [
+                {
+                    "name": "MainDepthSampler",
+                    "id": "minecraft:main:depth"
+                }
+            ],
+            "uniforms": []
+        },
+        {
+            "name": "realisticnightvision:night_vision_overlay",
+            "intarget": "swap",
+            "outtarget": "minecraft:main",
+            "auxtargets": [
+                {
+                    "name": "DarknessSampler",
+                    "id": "darkness"
+                },
+                {
+                    "name": "SceneSampler",
+                    "id": "scene"
+                },
+                {
+                    "name": "MonoMaskSampler",
+                    "id": "realisticnightvision:night_vision/transparent_mono_mask",
+                    "width": 328,
+                    "height": 328,
+                    "bilinear": true
+                },
+                {
+                    "name": "BinoMaskSampler",
+                    "id": "realisticnightvision:night_vision/transparent_bino_mask",
+                    "width": 328,
+                    "height": 328,
+                    "bilinear": true
+                },
+                {
+                    "name": "RpnvgMaskSampler",
+                    "id": "realisticnightvision:night_vision/transparent_rpnvg_mask",
+                    "width": 328,
+                    "height": 328,
+                    "bilinear": true
+                },
+                {
+                    "name": "ThreeCircleMaskSampler",
+                    "id": "realisticnightvision:night_vision/transparent_three_circle_mask",
+                    "width": 328,
+                    "height": 328,
+                    "bilinear": true
+                }
+            ],
+            "uniforms": [
+                {
+                    "name": "maskMode",
+                    "values": [
+                        1.0
+                    ]
+                }
+            ]
+        }
+    ]
+}

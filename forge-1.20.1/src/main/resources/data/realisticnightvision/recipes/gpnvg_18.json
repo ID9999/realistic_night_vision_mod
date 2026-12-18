@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "I": {
+      "item": "minecraft:iron_block"
+    },
+    "N": {
+      "item": "minecraft:iron_block"
+    },
+    "L": {
+      "item": "minecraft:blue_stained_glass"
+    }
+  },
+  "pattern": [
+    "GNL",
+    "NNI",
+    "GNL"
+  ],
+  "result": {
+    "count": 1,
+    "item": "realisticnightvision:gpnvg_18"
+  }
+}

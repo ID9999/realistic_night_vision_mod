@@ -1,0 +1,93 @@
+{
+    "blend": {
+        "func": "add",
+        "srcrgb": "one",
+        "dstrgb": "zero"
+    },
+    "vertex": "realisticnightvision:night_vision_vert",
+    "fragment": "realisticnightvision:night_vision",
+    "attributes": ["Position"],
+    "samplers": [
+        { "name": "LodDepthSampler" },
+        { "name": "SurfaceSampler" },
+        { "name": "AbcSampler" },
+        { "name": "HandDepthSampler" },
+        {
+            "name": "DiffuseSampler"
+        },
+        {
+            "name": "BrightnessSampler"
+        },
+        {
+            "name": "HeatMaskSampler"
+        },
+        {
+            "name": "BlemishSampler"
+        },
+        {
+            "name": "SceneDepthSampler"
+        }
+    ],
+    "uniforms": [
+        {"name": "SurfaceReady", "type": "float", "count": 1, "values": [0.0]},
+        {"name": "LodRowY", "type": "float", "count": 4, "values": [0.0, 0.0, 0.0, 0.0]},
+        {"name": "LodRowW", "type": "float", "count": 4, "values": [0.0, 0.0, 0.0, 1.0]},
+        {"name": "LodTop", "type": "float", "count": 1, "values": [1.0]},
+        {"name": "LodZeroToOne", "type": "float", "count": 1, "values": [0.0]},
+        {"name": "LodDepthMode", "type": "float", "count": 1, "values": [0.0]},
+        {"name": "NoiseLevel", "type": "float", "count": 1, "values": [1.0]},
+        {"name": "SparkleLevel", "type": "float", "count": 1, "values": [1.0]},
+        {"name": "LocalContrastLevel", "type": "float", "count": 1, "values": [1.0]},
+        {"name": "LaserGlowLevel", "type": "float", "count": 1, "values": [1.0]},
+        { "name": "VisibleBox", "type": "float", "count": 4, "values": [ -1.0, -1.0, 2.0, 2.0 ] },
+        { "name": "ProjMat",     "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+        { "name": "InSize",      "type": "float",     "count": 2,  "values": [ 1.0, 1.0 ] },
+        { "name": "OutSize",     "type": "float",     "count": 2,  "values": [ 1.0, 1.0 ] },
+        {"name": "noiseSeed", "type": "float", "count": 1, "values": [0.0]},
+        {"name": "InvViewProj", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ]},
+        {"name": "SceneDepthReady", "type": "float", "count": 1, "values": [0.0]},
+        {"name": "ThermalEnvironment", "type": "float", "count": 1, "values": [0.0]},
+        {"name": "phosphorHighlight", "type": "float", "count": 3, "values": [0.639215, 1.0, 0.0]},
+        {"name": "phosphorGain", "type": "float", "count": 1, "values": [1.0]},
+        {"name": "shaderPackActive", "type": "float", "count": 1, "values": [0.0]},
+        {"name": "ClipOnActive", "type": "float", "count": 1, "values": [0.0]},
+        {"name": "ClipOnField0", "type": "float", "count": 4, "values": [0.5, 0.5, 0.0, 0.0]},
+        {"name": "ClipOnField1", "type": "float", "count": 4, "values": [0.5, 0.5, 0.0, 0.0]},
+        {"name": "ClipOnField2", "type": "float", "count": 4, "values": [0.5, 0.5, 0.0, 0.0]},
+        {"name": "ClipOnField3", "type": "float", "count": 4, "values": [0.5, 0.5, 0.0, 0.0]},
+        {"name": "ClipOnSize0", "type": "float", "count": 4, "values": [0.13, 0.13, 0.0, 0.0]},
+        {"name": "ClipOnSize1", "type": "float", "count": 4, "values": [0.13, 0.13, 0.0, 0.0]},
+        {"name": "ClipOnSize2", "type": "float", "count": 4, "values": [0.13, 0.13, 0.0, 0.0]},
+        {"name": "ClipOnSize3", "type": "float", "count": 4, "values": [0.13, 0.13, 0.0, 0.0]},
+        {"name": "TubeBounds", "type": "float", "count": 4, "values": [0.0, 0.0, 1.0, 1.0]},
+        {"name": "TubeAreaCount", "type": "float", "count": 1, "values": [0.0]},
+        {"name": "TubeSeams", "type": "float", "count": 4, "values": [0.0, 0.0, 0.0, 0.0]},
+        {"name": "TubeArea0", "type": "float", "count": 4, "values": [0.0, 0.0, 0.0, 0.0]},
+        {"name": "TubeArea1", "type": "float", "count": 4, "values": [0.0, 0.0, 0.0, 0.0]},
+        {"name": "TubeArea2", "type": "float", "count": 4, "values": [0.0, 0.0, 0.0, 0.0]},
+        {"name": "TubeArea3", "type": "float", "count": 4, "values": [0.0, 0.0, 0.0, 0.0]},
+        {"name": "TubeShadow0", "type": "float", "count": 4, "values": [0.0, 0.0, 0.0, 0.0]},
+        {"name": "TubeShadow1", "type": "float", "count": 4, "values": [0.0, 0.0, 0.0, 0.0]},
+        {"name": "TubeShadow2", "type": "float", "count": 4, "values": [0.0, 0.0, 0.0, 0.0]},
+        {"name": "TubeShadow3", "type": "float", "count": 4, "values": [0.0, 0.0, 0.0, 0.0]},
+        {"name": "TubeHighlight0", "type": "float", "count": 4, "values": [0.0, 0.0, 0.0, 0.0]},
+        {"name": "TubeHighlight1", "type": "float", "count": 4, "values": [0.0, 0.0, 0.0, 0.0]},
+        {"name": "TubeHighlight2", "type": "float", "count": 4, "values": [0.0, 0.0, 0.0, 0.0]},
+        {"name": "TubeHighlight3", "type": "float", "count": 4, "values": [0.0, 0.0, 0.0, 0.0]},
+        {"name": "TubeSpec0", "type": "float", "count": 4, "values": [1.0, 1.0, 0.0, 0.0]},
+        {"name": "TubeSpec1", "type": "float", "count": 4, "values": [1.0, 1.0, 0.0, 0.0]},
+        {"name": "TubeSpec2", "type": "float", "count": 4, "values": [1.0, 1.0, 0.0, 0.0]},
+        {"name": "TubeSpec3", "type": "float", "count": 4, "values": [1.0, 1.0, 0.0, 0.0]},
+        {"name": "FusionCompass", "type": "float", "count": 1, "values": [1.0]},
+        {"name": "FusionCompassStyle", "type": "float", "count": 1, "values": [0.0]},
+        {"name": "FusionHeading", "type": "float", "count": 1, "values": [0.0]},
+        {"name": "BlemishCount", "type": "float", "count": 1, "values": [0.0]},
+        {"name": "ambientLight", "type": "float", "count": 1, "values": [1.0]},
+        {"name": "ambientIllumination", "type": "float", "count": 1, "values": [1.0]},        {"name": "colorSensitivity", "type": "float", "count": 3, "values": [1.0, 1.0, 1.0]},
+        {"name": "noiseStrength", "type": "float", "count": 1, "values": [1.0]},
+        {"name": "amplification", "type": "float", "count": 1, "values": [1.0]},
+        {"name": "phosphorColor", "type": "float", "count": 3, "values": [1.0, 1.0, 1.0]},
+        {"name": "anomalyChance", "type": "float", "count": 1, "values": [1.0]},
+        {"name": "anomalyStrength", "type": "float", "count": 1, "values": [1.0]}
+    ]
+}

@@ -1,0 +1,12 @@
+{
+  "values": [
+    "realisticnightvision:pvs_14_monocular",
+    "realisticnightvision:pvs_31_binoculars",
+    "realisticnightvision:pvs_7_binocular",
+    "realisticnightvision:rpnvg_panned",
+    "realisticnightvision:gpnvg_18",
+    "realisticnightvision:fpano",
+    "realisticnightvision:envg_b",
+    "realisticnightvision:nvg_bridge"
+  ]
+}

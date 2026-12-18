@@ -1,0 +1,17 @@
+# Build output and caches
+build/
+.gradle/
+bin/
+out/
+run/
+*.log
+
+# Editors (their settings hold local paths)
+.vscode/
+.idea/
+*.iml
+
+# Third-party jars the build compiles against: not ours to redistribute (see each libs/README.md)
+**/libs/*.jar
+
+.DS_Store

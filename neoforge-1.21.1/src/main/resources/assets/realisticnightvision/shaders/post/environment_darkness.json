@@ -1,0 +1,9 @@
+{
+    "targets": ["scene", "darkness", "applied"],
+    "passes": [
+        {"name": "realisticnightvision:night_vision_copy", "intarget": "minecraft:main", "outtarget": "scene", "uniforms": []},
+        {"name": "realisticnightvision:night_vision_darkness", "intarget": "minecraft:main", "outtarget": "darkness", "auxtargets": [{"name": "MainDepthSampler", "id": "minecraft:main:depth"}], "uniforms": []},
+        {"name": "realisticnightvision:environment_darkness_apply", "intarget": "scene", "outtarget": "applied", "auxtargets": [{"name": "DarknessSampler", "id": "darkness"}], "uniforms": []},
+        {"name": "realisticnightvision:flashlight", "intarget": "applied", "outtarget": "minecraft:main", "auxtargets": [{"name": "MainDepthSampler", "id": "minecraft:main:depth"}, {"name": "SceneSampler", "id": "scene"}], "uniforms": []}
+    ]
+}

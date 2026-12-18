@@ -1,0 +1,6 @@
+{
+  "parent": "realisticnightvision:item/ir_laser",
+  "textures": {
+    "indicator": "realisticnightvision:item/ir_laser_indicator_on"
+  }
+}

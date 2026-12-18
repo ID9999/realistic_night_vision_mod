@@ -1,0 +1,7 @@
+{
+    "targets": ["lit"],
+    "passes": [
+        {"name": "realisticnightvision:flashlight", "intarget": "minecraft:main", "outtarget": "lit", "auxtargets": [{"name": "MainDepthSampler", "id": "minecraft:main:depth"}, {"name": "SceneSampler", "id": "minecraft:main"}], "uniforms": []},
+        {"name": "realisticnightvision:night_vision_copy", "intarget": "lit", "outtarget": "minecraft:main", "uniforms": []}
+    ]
+}

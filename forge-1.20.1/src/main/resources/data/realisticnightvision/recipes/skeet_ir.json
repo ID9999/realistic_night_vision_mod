@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "B": {
+      "item": "minecraft:iron_block"
+    },
+    "T": {
+      "item": "minecraft:stone_button"
+    },
+    "S": {
+      "item": "realisticnightvision:thermal_sensor_640"
+    },
+    "G": {
+      "item": "minecraft:black_stained_glass"
+    }
+  },
+  "pattern": [
+    "IB ",
+    "TSG",
+    "IB "
+  ],
+  "result": {
+    "count": 1,
+    "item": "realisticnightvision:skeet_ir"
+  }
+}

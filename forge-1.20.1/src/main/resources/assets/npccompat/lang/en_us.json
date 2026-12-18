@@ -1,0 +1,6 @@
+{
+  "npccompat.ai.nightvision": "Night vision",
+  "npccompat.ai.nightvision.hint": "In the dark (at night, in caves) the NPC only spots enemies within its dark range, unless it wears night vision goggles: then it flips them down and keeps its normal aggro range",
+  "npccompat.ai.darkrange": "Dark range",
+  "npccompat.ai.darkrange.hint": "How far the NPC spots enemies in the dark without night vision goggles (never more than its aggro range)"
+}

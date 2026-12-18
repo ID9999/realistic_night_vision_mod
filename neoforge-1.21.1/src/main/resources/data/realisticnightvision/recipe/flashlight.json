@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "S": { "item": "minecraft:lever" },
+    "C": { "tag": "minecraft:coals" },
+    "G": { "item": "minecraft:glass" }
+  },
+  "pattern": [
+    " I ",
+    "SCG",
+    " I "
+  ],
+  "result": { "count": 1, "id": "realisticnightvision:flashlight" }
+}

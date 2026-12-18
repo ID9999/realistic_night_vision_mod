@@ -1,0 +1,26 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "customnpcs"
+    }
+  ],
+  "entities": [
+    "customnpcs:customnpc",
+    "customnpcs:customnpc64x32",
+    "customnpcs:customnpcalex",
+    "customnpcs:customnpcclassic"
+  ],
+  "slots": [
+    "head",
+    "necklace",
+    "back",
+    "body",
+    "bracelet",
+    "hands",
+    "ring",
+    "belt",
+    "charm",
+    "curio"
+  ]
+}

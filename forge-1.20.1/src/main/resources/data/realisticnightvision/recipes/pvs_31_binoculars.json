@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": {
+      "item": "minecraft:stone_button"
+    },
+    "C": {
+      "item": "minecraft:coal_block"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "I": {
+      "item": "minecraft:iron_block"
+    },
+    "N": {
+      "item": "minecraft:iron_block"
+    },
+    "L": {
+      "item": "minecraft:blue_stained_glass"
+    }
+  },
+  "pattern": [
+    "GNL",
+    "CIB",
+    "GNL"
+  ],
+  "result": {
+    "count": 1,
+    "item": "realisticnightvision:pvs_31_binoculars"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "realisticnightvision:item/flashlight",
+  "textures": {
+    "lens": "realisticnightvision:item/flashlight_lens_on"
+  },
+  "overrides": []
+}

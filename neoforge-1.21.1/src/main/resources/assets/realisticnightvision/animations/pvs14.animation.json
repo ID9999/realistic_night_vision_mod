@@ -1,0 +1,186 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.pvs14.off_state": {
+			"loop": "hold_on_last_frame",
+			"animation_length": 0.25,
+			"bones": {
+				"pvs14": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.25": [-110, 0, 0]
+					},
+					"scale": 0.8
+				},
+				"hat": {
+					"scale": 0.8
+				}
+			}
+		},
+		"animation.pvs14.off_state_fp": {
+			"loop": "hold_on_last_frame",
+			"animation_length": 0.25,
+			"bones": {
+				"pvs14": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.25": [-110, 0, 0]
+					},
+					"position": [0, 2, 0]
+				},
+				"hat": {
+					"position": [0, 2, 0]
+				}
+			}
+		},
+		"animation.pvs14.not_in_use_first_person": {
+			"loop": true,
+			"animation_length": 1.1,
+			"bones": {
+				"pvs14": {
+					"rotation": [-110, 0, 0],
+					"position": [0, 2, 0]
+				},
+				"hat": {
+					"position": [0, 2, 0]
+				}
+			}
+		},
+		"animation.pvs14.not_in_use": {
+			"loop": true,
+			"bones": {
+				"pvs14": {
+					"rotation": [-110, 0, 0],
+					"scale": 0.8
+				},
+				"hat": {
+					"scale": 0.8
+				}
+			}
+		},
+		"animation.pvs14.in_use": {
+			"loop": true,
+			"animation_length": 1,
+			"bones": {
+				"nv_goggles": {
+					"rotation": [-222.5, 0, 0],
+					"position": [0, 0, 0]
+				},
+				"bone4": {
+					"scale": 0
+				},
+				"pvs14": {
+					"position": [0, 0, 0],
+					"scale": 0.8
+				},
+				"hat": {
+					"scale": 0.8
+				}
+			}
+		},
+		"animation.pvs14.in_use_first_person": {
+			"animation_length": 1.1,
+			"bones": {
+				"pvs14": {
+					"position": [0, 2, 0],
+					"scale": 0
+				},
+				"undefined": {
+					"scale": 0
+				},
+				"hat": {
+					"position": [0, 2, 0],
+					"scale": 0
+				}
+			},
+			"particle_effects": {
+				"0.0": [
+					{
+						"effect": "intense2",
+						"locator": "image"
+					},
+					{
+						"effect": "intense3",
+						"locator": "image"
+					},
+					{
+						"effect": "intense4",
+						"locator": "image"
+					},
+					{
+						"effect": "intense5",
+						"locator": "image"
+					},
+					{
+						"effect": "intense6",
+						"locator": "image"
+					},
+					{
+						"effect": "intense",
+						"locator": "image"
+					}
+				]
+			}
+		},
+		"animation.pvs14.on_state": {
+			"loop": "hold_on_last_frame",
+			"animation_length": 0.25,
+			"bones": {
+				"pvs14": {
+					"rotation": {
+						"0.0": [-110, 0, 0],
+						"0.25": [0, 0, 0]
+					},
+					"position": [0, 2, 0],
+					"scale": 0.8
+				},
+				"hat": {
+					"scale": 0.8
+				}
+			}
+		},
+		"animation.pvs14.on_state_fp": {
+			"loop": "hold_on_last_frame",
+			"animation_length": 0.25,
+			"bones": {
+				"pvs14": {
+					"rotation": {
+						"0.0": [-110, 0, 0],
+						"0.25": [0, 0, 0]
+					}
+				},
+				"hat": {
+					"position": [0, 2, 0]
+				}
+			},
+			"particle_effects": {
+				"0.0": [
+					{
+						"effect": "intense2",
+						"locator": "image"
+					},
+					{
+						"effect": "intense3",
+						"locator": "image"
+					},
+					{
+						"effect": "intense4",
+						"locator": "image"
+					},
+					{
+						"effect": "intense5",
+						"locator": "image"
+					},
+					{
+						"effect": "intense6",
+						"locator": "image"
+					},
+					{
+						"effect": "intense",
+						"locator": "image"
+					}
+				]
+			}
+		}
+	}
+}

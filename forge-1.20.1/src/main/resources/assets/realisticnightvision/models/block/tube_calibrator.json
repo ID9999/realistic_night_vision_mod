@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "realisticnightvision:block/nvg_workbench_top",
+    "front": "realisticnightvision:block/tube_calibrator_front",
+    "side": "realisticnightvision:block/nvg_workbench_side",
+    "bottom": "realisticnightvision:block/nvg_workbench_bottom"
+  }
+}

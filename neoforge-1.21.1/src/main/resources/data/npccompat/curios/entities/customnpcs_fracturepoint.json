@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "customnpcs"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "fracturepoint"
+    }
+  ],
+  "entities": [
+    "customnpcs:customnpc",
+    "customnpcs:customnpc64x32",
+    "customnpcs:customnpcalex",
+    "customnpcs:customnpcclassic"
+  ],
+  "slots": [
+    "backpack",
+    "shoulderpads",
+    "uniform",
+    "mask"
+  ]
+}

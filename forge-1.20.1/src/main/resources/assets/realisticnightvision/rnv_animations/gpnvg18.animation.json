@@ -1,0 +1,189 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.gpnvg18.off_state": {
+			"loop": "hold_on_last_frame",
+			"animation_length": 0.25,
+			"bones": {
+				"gpnvg18": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.25": [-110, 0, 0]
+					},
+					"scale": 0.7
+				},
+				"hat": {
+					"scale": 0.7
+				}
+			}
+		},
+		"animation.gpnvg18.off_state_fp": {
+			"loop": "hold_on_last_frame",
+			"animation_length": 0.25,
+			"bones": {
+				"gpnvg18": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.25": [-110, 0, 0]
+					},
+					"position": [0, 2, 0]
+				},
+				"hat2": {
+					"position": [0, 2, 0]
+				}
+			}
+		},
+		"animation.gpnvg18.not_in_use_first_person": {
+			"loop": true,
+			"animation_length": 1.1,
+			"bones": {
+				"gpnvg18": {
+					"rotation": [-110, 0, 0],
+					"position": [0, 2, 0]
+				},
+				"hat2": {
+					"position": [0, 2, 0]
+				}
+			}
+		},
+		"animation.gpnvg18.not_in_use": {
+			"loop": true,
+			"bones": {
+				"gpnvg18": {
+					"rotation": [-110, 0, 0],
+					"scale": 0.7
+				},
+				"hat2": {
+					"scale": 0.7
+				}
+			}
+		},
+		"animation.gpnvg18.in_use": {
+			"loop": true,
+			"animation_length": 1,
+			"bones": {
+				"nv_goggles": {
+					"rotation": [-222.5, 0, 0],
+					"position": [0, 0, 0]
+				},
+				"bone4": {
+					"scale": 0
+				},
+				"gpnvg18": {
+					"position": [0, 0, 0],
+					"scale": 0.8
+				},
+				"hat": {
+					"scale": 0.8
+				},
+				"test": {
+					"scale": [8.4, 3.5, 1]
+				}
+			}
+		},
+		"animation.gpnvg18.in_use_first_person": {
+			"animation_length": 1.1,
+			"bones": {
+				"gpnvg18": {
+					"position": [0, 2, 0],
+					"scale": 0
+				},
+				"undefined": {
+					"scale": 0
+				},
+				"hat": {
+					"position": [0, 2, 0],
+					"scale": 0
+				}
+			},
+			"particle_effects": {
+				"0.0": [
+					{
+						"effect": "intense2",
+						"locator": "image"
+					},
+					{
+						"effect": "intense3",
+						"locator": "image"
+					},
+					{
+						"effect": "intense4",
+						"locator": "image"
+					},
+					{
+						"effect": "intense5",
+						"locator": "image"
+					},
+					{
+						"effect": "intense6",
+						"locator": "image"
+					},
+					{
+						"effect": "intense",
+						"locator": "image"
+					}
+				]
+			}
+		},
+		"animation.gpnvg18.on_state": {
+			"loop": "hold_on_last_frame",
+			"animation_length": 0.25,
+			"bones": {
+				"gpnvg18": {
+					"rotation": {
+						"0.0": [-110, 0, 0],
+						"0.25": [0, 0, 0]
+					},
+					"position": [0, 2, 0],
+					"scale": 0.8
+				},
+				"hat": {
+					"scale": 0.8
+				}
+			}
+		},
+		"animation.gpnvg18.on_state_fp": {
+			"loop": "hold_on_last_frame",
+			"animation_length": 0.25,
+			"bones": {
+				"gpnvg18": {
+					"rotation": {
+						"0.0": [-110, 0, 0],
+						"0.25": [0, 0, 0]
+					}
+				},
+				"hat": {
+					"position": [0, 2, 0]
+				}
+			},
+			"particle_effects": {
+				"0.0": [
+					{
+						"effect": "intense2",
+						"locator": "image"
+					},
+					{
+						"effect": "intense3",
+						"locator": "image"
+					},
+					{
+						"effect": "intense4",
+						"locator": "image"
+					},
+					{
+						"effect": "intense5",
+						"locator": "image"
+					},
+					{
+						"effect": "intense6",
+						"locator": "image"
+					},
+					{
+						"effect": "intense",
+						"locator": "image"
+					}
+				]
+			}
+		}
+	}
+}

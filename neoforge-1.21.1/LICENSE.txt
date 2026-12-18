@@ -1,0 +1,16 @@
+Realistic Night Vision
+Copyright (c) 2026 Victory Fire Studios. All Rights Reserved.
+
+You may download and play this mod, use it in modpacks as long as the modpack
+downloads it from the official CurseForge page, and make videos, streams and
+screenshots with it.
+
+Without prior written permission from Victory Fire Studios you may not:
+  - modify the mod, its code, models, textures or other assets and release the result;
+  - re-upload or redistribute the mod, in original or modified form;
+  - use its code, models, textures or other assets in other projects.
+
+To ask for permission, contact Victory Fire Studios through the mod's CurseForge page.
+
+THE MOD IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. VICTORY FIRE STUDIOS IS NOT
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM ITS USE.

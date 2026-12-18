@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "customnpcs"
+    }
+  ],
+  "entities": [
+    "customnpcs:customnpc",
+    "customnpcs:customnpc64x32",
+    "customnpcs:customnpcalex",
+    "customnpcs:customnpcclassic"
+  ],
+  "slots": [
+    "nvg"
+  ]
+}

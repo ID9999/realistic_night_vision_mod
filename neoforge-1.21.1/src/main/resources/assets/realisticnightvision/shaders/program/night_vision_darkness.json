@@ -1,0 +1,43 @@
+{
+    "blend": {
+        "func": "add",
+        "srcrgb": "one",
+        "dstrgb": "zero"
+    },
+    "vertex": "realisticnightvision:night_vision_vert",
+    "fragment": "realisticnightvision:night_vision_darkness",
+    "attributes": ["Position"],
+    "samplers": [
+        { "name": "LodDepthSampler" },
+        { "name": "DiffuseSampler" },
+        { "name": "MainDepthSampler" },
+        { "name": "SceneDepthSampler" },
+        { "name": "LightVolumeSampler" },
+        { "name": "FarLampSampler" },
+        { "name": "ThermalLensSampler" },
+        { "name": "ThermalLensAltSampler" }
+    ],
+    "uniforms": [
+        {"name": "LodRowY", "type": "float", "count": 4, "values": [0.0, 0.0, 0.0, 0.0]},
+        {"name": "LodRowW", "type": "float", "count": 4, "values": [0.0, 0.0, 0.0, 1.0]},
+        {"name": "LodTop", "type": "float", "count": 1, "values": [1.0]},
+        {"name": "LodZeroToOne", "type": "float", "count": 1, "values": [0.0]},
+        {"name": "LodDepthMode", "type": "float", "count": 1, "values": [0.0]},
+        { "name": "HiddenBox", "type": "float", "count": 4, "values": [ 2.0, 2.0, -1.0, -1.0 ] },
+        { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+        { "name": "InSize", "type": "float", "count": 2, "values": [ 1.0, 1.0 ] },
+        { "name": "OutSize", "type": "float", "count": 2, "values": [ 1.0, 1.0 ] },
+        { "name": "InvViewProj", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+        { "name": "CameraOffset", "type": "float", "count": 3, "values": [ 0.0, 0.0, 0.0 ] },
+        { "name": "FarLampOffset", "type": "float", "count": 3, "values": [ 0.0, 0.0, 0.0 ] },
+        { "name": "FarLampReady", "type": "float", "count": 1, "values": [ 0.0 ] },
+        { "name": "SkyBrightness", "type": "float", "count": 1, "values": [ 1.0 ] },
+        { "name": "MinRetention", "type": "float", "count": 1, "values": [ 1.0 ] },
+        { "name": "WellLit", "type": "float", "count": 1, "values": [ 0.7 ] },
+        { "name": "FarRetention", "type": "float", "count": 1, "values": [ 1.0 ] },
+        { "name": "HandRetention", "type": "float", "count": 1, "values": [ 1.0 ] },
+        { "name": "Enabled", "type": "float", "count": 1, "values": [ 0.0 ] },
+        { "name": "HandDetect", "type": "float", "count": 1, "values": [ 1.0 ] },
+        { "name": "ThermalLensActive", "type": "float", "count": 1, "values": [ 0.0 ] }
+    ]
+}

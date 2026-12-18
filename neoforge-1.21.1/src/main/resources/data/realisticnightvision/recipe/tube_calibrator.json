@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "T": { "item": "minecraft:redstone_torch" },
+    "K": { "item": "minecraft:book" },
+    "R": { "item": "minecraft:redstone" },
+    "L": { "item": "minecraft:lapis_lazuli" },
+    "I": { "item": "minecraft:iron_ingot" }
+  },
+  "pattern": [
+    "TK ",
+    "RLR",
+    "III"
+  ],
+  "result": { "count": 1, "id": "realisticnightvision:tube_calibrator" }
+}

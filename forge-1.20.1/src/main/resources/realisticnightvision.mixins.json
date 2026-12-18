@@ -1,0 +1,27 @@
+{
+  "required": true,
+  "package": "com.victoryfirestudios.realisticnightvision.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "InventoryMenuMixin",
+    "PlayerMixin",
+    "PointBlankAccuracyMixin"
+  ],
+  "client": [
+    "BeaconRendererMixin",
+    "CustomHeadLayerMixin",
+    "GameRendererMixin",
+    "HumanoidModelMixin",
+    "GameRendererInvoker",
+    "GameRendererEffectAccessor",
+    "LightTextureMixin",
+    "PointBlankAuxRendererMixin",
+    "PointBlankInfraredGlowMixin",
+    "PointBlankPipLayerMixin",
+    "PointBlankWeaponLightMixin",
+    "ItemInHandRendererMixin",
+    "PostPassMixin"
+  ],
+  "minVersion": "0.8",
+  "refmap": "realisticnightvision.refmap.json"
+}

@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "realisticnightvision:block/tube_calibrator" },
+    "facing=east": { "model": "realisticnightvision:block/tube_calibrator", "y": 90 },
+    "facing=south": { "model": "realisticnightvision:block/tube_calibrator", "y": 180 },
+    "facing=west": { "model": "realisticnightvision:block/tube_calibrator", "y": 270 }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "T": { "item": "minecraft:redstone_torch" },
+    "B": { "item": "minecraft:iron_block" },
+    "R": { "item": "minecraft:redstone_block" },
+    "S": { "item": "realisticnightvision:thermal_sensor_384" },
+    "I": { "item": "minecraft:iron_ingot" }
+  },
+  "pattern": [
+    " T ",
+    "BRS",
+    "II "
+  ],
+  "result": { "count": 1, "id": "realisticnightvision:pas29b_ecoti" }
+}

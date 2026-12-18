@@ -1,0 +1,41 @@
+{
+    "blend": {
+        "func": "add",
+        "srcrgb": "one",
+        "dstrgb": "zero"
+    },
+    "vertex": "realisticnightvision:night_vision_vert",
+    "fragment": "realisticnightvision:flashlight",
+    "attributes": ["Position"],
+    "samplers": [
+        { "name": "DiffuseSampler" },
+        { "name": "SceneSampler" },
+        { "name": "SceneDepthSampler" },
+        { "name": "LightVolumeSampler" },
+        { "name": "MainDepthSampler" }
+    ],
+    "uniforms": [
+        { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+        { "name": "InSize", "type": "float", "count": 2, "values": [ 1.0, 1.0 ] },
+        { "name": "OutSize", "type": "float", "count": 2, "values": [ 1.0, 1.0 ] },
+        { "name": "InvViewProj", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+        { "name": "SceneDepthReady", "type": "float", "count": 1, "values": [ 0.0 ] },
+        { "name": "LaserFrom0", "type": "float", "count": 4, "values": [ 0.0, 0.0, 0.0, 0.0 ] },
+        { "name": "LaserTo0", "type": "float", "count": 3, "values": [ 0.0, 0.0, 0.0 ] },
+        { "name": "LaserFrom1", "type": "float", "count": 4, "values": [ 0.0, 0.0, 0.0, 0.0 ] },
+        { "name": "LaserTo1", "type": "float", "count": 3, "values": [ 0.0, 0.0, 0.0 ] },
+        { "name": "LaserFrom2", "type": "float", "count": 4, "values": [ 0.0, 0.0, 0.0, 0.0 ] },
+        { "name": "LaserTo2", "type": "float", "count": 3, "values": [ 0.0, 0.0, 0.0 ] },
+        { "name": "LaserFrom3", "type": "float", "count": 4, "values": [ 0.0, 0.0, 0.0, 0.0 ] },
+        { "name": "LaserTo3", "type": "float", "count": 3, "values": [ 0.0, 0.0, 0.0 ] },
+        { "name": "FlashlightHaze", "type": "float", "count": 1, "values": [ 1.0 ] },
+        { "name": "FlashlightOn", "type": "float", "count": 1, "values": [ 0.0 ] },
+        { "name": "FlashlightOrigin", "type": "float", "count": 3, "values": [ 0.0, 0.0, 0.0 ] },
+        { "name": "FlashlightDirection", "type": "float", "count": 3, "values": [ 0.0, 0.0, -1.0 ] },
+        { "name": "FlashlightAmbient", "type": "float", "count": 1, "values": [ 0.0 ] },
+        { "name": "FlashlightBoost", "type": "float", "count": 1, "values": [ 1.0 ] },
+        { "name": "LightVolumeReady", "type": "float", "count": 1, "values": [ 0.0 ] },
+        { "name": "CameraOffset", "type": "float", "count": 3, "values": [ 0.0, 0.0, 0.0 ] },
+        { "name": "SkyBrightness", "type": "float", "count": 1, "values": [ 1.0 ] }
+    ]
+}

@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": {
+      "item": "minecraft:stone_button"
+    },
+    "C": {
+      "item": "minecraft:coal"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "N": {
+      "item": "minecraft:iron_block"
+    },
+    "L": {
+      "item": "minecraft:blue_stained_glass"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "pattern": [
+    "GIB",
+    "CNL",
+    "GIR"
+  ],
+  "result": {
+    "count": 1,
+    "item": "realisticnightvision:pvs_7_binocular"
+  }
+}

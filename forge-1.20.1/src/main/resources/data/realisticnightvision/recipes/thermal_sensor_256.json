@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "Q": {
+      "item": "minecraft:quartz"
+    },
+    "S": {
+      "item": "minecraft:black_stained_glass"
+    },
+    "R": {
+      "item": "minecraft:redstone_block"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    }
+  },
+  "pattern": [
+    "QSQ",
+    "SRS",
+    "DDD"
+  ],
+  "result": {
+    "count": 1,
+    "item": "realisticnightvision:thermal_sensor_256"
+  }
+}

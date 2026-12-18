@@ -1,0 +1,57 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="Victory Fire Studios"
+credits="Made by Victory Fire Studios"
+description='''
+Makes night vision much more realistic.
+'''
+
+[[mixins]]
+config="${mod_id}.mixins.json"
+
+[[mixins]]
+config="${mod_id}.npc.mixins.json"
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+# Optional: NPC goggles, Curios slots and the night vision AI option.
+[[dependencies.${mod_id}]]
+    modId="customnpcs"
+    type="optional"
+    versionRange="*"
+    ordering="AFTER"
+    side="BOTH"
+
+# Built in now; the standalone mod would apply everything twice.
+[[dependencies.${mod_id}]]
+    modId="npccompat"
+    type="incompatible"
+    versionRange="*"
+    ordering="NONE"
+    side="BOTH"
+
+# Optional: with Curios, goggles get a proper Curios slot (also visible in creative).
+[[dependencies.${mod_id}]]
+    modId="curios"
+    type="optional"
+    versionRange="[9.0,)"
+    ordering="NONE"
+    side="BOTH"
