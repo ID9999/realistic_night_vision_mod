@@ -32,7 +32,7 @@ To build, put the jars listed in `libs/README.md` into that folder's `libs` fold
 
 ## AI use
 
-AI tools were used for the additions on top of the base mod, like the shaders, newer features and the 1.20.1 port, and for a few simple textures. All the NVG models and their textures were made by hand without AI.
+AI tools were used for the additions on top of the base mod, like the shaders, newer features and the 1.20.1 port, and for a few simple textures. All the NVG models, their textures and their UI were made by hand without AI.
 
 ## License
 
