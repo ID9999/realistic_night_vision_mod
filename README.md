@@ -30,6 +30,10 @@ Get the jar from the [releases page](https://github.com/ID9999/realistic_night_v
 
 To build, put the jars listed in `libs/README.md` into that folder's `libs` folder (only compiled against, not included in the mod), then run `gradlew build`. The jar ends up in `build/libs`.
 
+## AI use
+
+AI tools were used for the additions on top of the base mod, like the shaders, newer features and the 1.20.1 port, and for a few simple textures.
+
 ## License
 
 All Rights Reserved, see [LICENSE.txt](LICENSE.txt). You can play it and use it in videos and screenshots, but don't reupload it, release edited versions or use the code or assets somewhere else without asking first.
